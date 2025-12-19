@@ -41,5 +41,4 @@ House prices depend on multiple factors such as location, size, and number of ro
 
 ---
 
-## 🏗️ Project Structure
 
